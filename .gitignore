@@ -1,8 +1,22 @@
+# Build
 bin/
 obj/
+
+# IDE
 .vs/
 .vscode/
+
+# SQLite
 App_Data/visits.db
 App_Data/visits.db-shm
 App_Data/visits.db-wal
+
+# Backup
 wwwroot_backup/
+
+# User-specific files
+*.user
+*.suo
+
+# Publish output
+publish/

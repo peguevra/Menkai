@@ -17,7 +17,7 @@ var connectionString = new SqliteConnectionStringBuilder
     DataSource = dbPath
 }.ToString();
 
-string[] facilities = ["信愛苑", "わかば", "clinicSHIRO"];
+string[] facilities = ["信愛苑", "わかば", "clinicSHIRO", "事務"];
 
 await using (var connection = new SqliteConnection(connectionString))
 {
@@ -71,7 +71,8 @@ app.MapGet("/api/reservations", async (string? date) =>
                 WHEN '信愛苑' THEN 1
                 WHEN 'わかば' THEN 2
                 WHEN 'clinicSHIRO' THEN 3
-                ELSE 4
+                WHEN '事務' THEN 4
+                ELSE 5
             END,
             VisitTime,
             Id;
